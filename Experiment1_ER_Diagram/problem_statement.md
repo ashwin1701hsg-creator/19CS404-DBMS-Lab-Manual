@@ -1,5 +1,3 @@
-# ER Diagram Workshop – Submission Template
-
 ## Objective
 To understand and apply ER modeling concepts by creating ER diagrams for real-world applications.
 
@@ -23,30 +21,20 @@ FlexiFit Gym wants a database to manage its members, trainers, and fitness progr
 
 ### ER Diagram:
 *Paste or attach your diagram here*  
-![ER Diagram](er_diagram_fitness.png)
+<img width="1098" height="807" alt="exp 1 A image" src="https://github.com/user-attachments/assets/7a7f377f-e1e2-462c-9e5b-89b48625b373" />
+
 
 ### Entities and Attributes
-
-| Entity | Attributes (PK, FK) | Notes |
-|--------|--------------------|-------|
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
+<img width="1800" height="1279" alt="exp 1 A en and re img" src="https://github.com/user-attachments/assets/2c1ac798-638f-4b8a-b2ce-d2eadd0c89dd" />
 
 ### Relationships and Constraints
 
-| Relationship | Cardinality | Participation | Notes |
-|--------------|------------|---------------|-------|
-|              |            |               |       |
-|              |            |               |       |
-|              |            |               |       |
+<img width="1800" height="1185" alt="exp 1 A re and co img" src="https://github.com/user-attachments/assets/6535e39d-e076-467c-aed8-33282d21ba3a" />
 
 ### Assumptions
-- 
-- 
-- 
+- Each member has a unique Member ID.
+- Members register for fitness programs and memberships.
+- Payments and attendance details are recorded for each member.
 
 ---
 
@@ -65,30 +53,23 @@ The Central Library wants to manage book lending and cultural events.
 
 ### ER Diagram:
 *Paste or attach your diagram here*  
-![ER Diagram](er_diagram_library.png)
+<img width="1278" height="812" alt="exp 1 B image" src="https://github.com/user-attachments/assets/c1c5f823-edc9-4420-b5d4-f639b69383aa" />
+
 
 ### Entities and Attributes
 
-| Entity | Attributes (PK, FK) | Notes |
-|--------|--------------------|-------|
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/af541b3f-93e6-4acb-b981-535c0ae0ed4e" />
+
 
 ### Relationships and Constraints
 
-| Relationship | Cardinality | Participation | Notes |
-|--------------|------------|---------------|-------|
-|              |            |               |       |
-|              |            |               |       |
-|              |            |               |       |
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/45d445f6-bb7d-4880-ba3d-e5570a79456a" />
+
 
 ### Assumptions
-- 
-- 
-- 
+- Each member has a unique Member ID.
+- Each book has a unique Book ID.
+- Members can register for multiple library events.
 
 ---
 
@@ -107,30 +88,23 @@ A popular restaurant wants to manage reservations, orders, and billing.
 
 ### ER Diagram:
 *Paste or attach your diagram here*  
-![ER Diagram](er_diagram_restaurant.png)
+<img width="1297" height="820" alt="exp 1 C image" src="https://github.com/user-attachments/assets/e8b9f381-d1dc-43de-9d9b-bd2a8bd69b5c" />
+
 
 ### Entities and Attributes
 
-| Entity | Attributes (PK, FK) | Notes |
-|--------|--------------------|-------|
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/582cb90d-8fd7-4fa1-85bd-125bb6bf6d4f" />
+
 
 ### Relationships and Constraints
 
-| Relationship | Cardinality | Participation | Notes |
-|--------------|------------|---------------|-------|
-|              |            |               |       |
-|              |            |               |       |
-|              |            |               |       |
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b062d15f-c6c7-459e-9fa7-d8679e9cb775" />
+
 
 ### Assumptions
-- 
-- 
-- 
+- Each customer has a unique Customer ID.
+- Each reservation is assigned to a table.
+- Each order is handled by a staff member.
 
 ---
 
