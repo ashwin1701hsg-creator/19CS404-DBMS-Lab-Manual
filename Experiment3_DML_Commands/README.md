@@ -46,124 +46,82 @@ Used to retrieve records from a table.
 SELECT column1, column2 FROM table_name WHERE condition;
 ```
 **Question 1**
---
--- Paste Question 1 here
-
-```sql
--- Paste your SQL code below for Question 1
-```
+<img width="1172" height="656" alt="image" src="https://github.com/user-attachments/assets/ba67a83e-94fe-4406-8535-34a70f9ad43f" />
 
 **Output:**
 
-![Output1](output.png)
+<img width="1305" height="527" alt="image" src="https://github.com/user-attachments/assets/e19249b4-16ee-4fb7-8966-cf635d0b3e54" />
 
 **Question 2**
----
--- Paste Question 2 here
+<img width="1062" height="572" alt="image" src="https://github.com/user-attachments/assets/f24467c3-3786-4697-b183-e278677ee0a2" />
 
-```sql
--- Paste your SQL code below for Question 2
-```
 
 **Output:**
 
-![Output2](output.png)
+<img width="1262" height="422" alt="image" src="https://github.com/user-attachments/assets/c1112f0d-736a-45f5-b4e0-eb774a0907b7" />
 
 **Question 3**
----
--- Paste Question 3 here
+<img width="1410" height="826" alt="image" src="https://github.com/user-attachments/assets/928074be-87b2-42b6-9c76-bb8e3920f7d1" />
 
-```sql
--- Paste your SQL code below for Question 3
-```
 
 **Output:**
 
-![Output3](output.png)
+<img width="1306" height="527" alt="image" src="https://github.com/user-attachments/assets/2989a7d5-9927-443a-bff6-ff76139486e5" />
 
 **Question 4**
----
--- Paste Question 4 here
-
-```sql
--- Paste your SQL code below for Question 4
-```
+<img width="1371" height="756" alt="image" src="https://github.com/user-attachments/assets/addd02b7-fc4c-40a0-837a-7ccfabe5219d" />
 
 **Output:**
 
-![Output4](output.png)
+<img width="1267" height="555" alt="image" src="https://github.com/user-attachments/assets/57d93da4-d0b0-4858-bc64-3f4fc67072ef" />
 
 **Question 5**
----
--- Paste Question 5 here
+<img width="1340" height="672" alt="image" src="https://github.com/user-attachments/assets/e35b74e9-caf1-47f3-bbe0-c733311b46fc" />
 
-```sql
--- Paste your SQL code below for Question 5
-```
 
 **Output:**
 
-![Output5](output.png)
+<img width="1286" height="535" alt="image" src="https://github.com/user-attachments/assets/f15d579d-7384-4215-84a4-af7c16aef20c" />
 
 **Question 6**
----
--- Paste Question 6 here
+<img width="1402" height="577" alt="image" src="https://github.com/user-attachments/assets/c94e83e9-cb54-4f89-9f21-665c2c4e0eec" />
 
-```sql
--- Paste your SQL code below for Question 6
-```
 
 **Output:**
 
-![Output6](output.png)
+<img width="1267" height="457" alt="image" src="https://github.com/user-attachments/assets/b7b369e0-c879-4f32-842d-cad2c906646d" />
+
 
 **Question 7**
----
--- Paste Question 7 here
-
-```sql
--- Paste your SQL code below for Question 7
-```
+<img width="1067" height="262" alt="image" src="https://github.com/user-attachments/assets/0e117357-0ddf-4a20-beeb-b76e919df7f9" />
 
 **Output:**
 
-![Output7](output.png)
+<img width="1297" height="447" alt="image" src="https://github.com/user-attachments/assets/59e81933-9a62-4f84-b3d7-463ac4731a79" />
 
 **Question 8**
----
--- Paste Question 8 here
+<img width="1417" height="647" alt="image" src="https://github.com/user-attachments/assets/a6f3287f-1868-4c1f-9273-05b47db91097" />
 
-```sql
--- Paste your SQL code below for Question 8
-```
 
 **Output:**
 
-![Output8](output.png)
+<img width="1272" height="620" alt="image" src="https://github.com/user-attachments/assets/77622372-e28a-4b35-8518-8e1cf638670c" />
 
 **Question 9**
----
--- Paste Question 9 here
+<img width="1401" height="751" alt="image" src="https://github.com/user-attachments/assets/8123f823-dd34-4963-9365-7eb06c10f715" />
 
-```sql
--- Paste your SQL code below for Question 9
-```
 
 **Output:**
 
-![Output9](output.png)
+<img width="797" height="550" alt="image" src="https://github.com/user-attachments/assets/dbda4ef1-4a03-4787-974a-a62df64b2ce4" />
 
 **Question 10**
----
--- Paste Question 10 here
+<img width="1247" height="571" alt="image" src="https://github.com/user-attachments/assets/93b164c3-1d48-443f-820d-879e1cf72cf1" />
 
-```sql
--- Paste your SQL code below for Question 10
-```
 
 **Output:**
 
-![Output10](output.png)
+<img width="1267" height="320" alt="image" src="https://github.com/user-attachments/assets/f0554ed7-142b-4a3c-b2bf-ce572da25eec" />
 
 ## RESULT
 Thus, the SQL queries to implement DML commands have been executed successfully.
