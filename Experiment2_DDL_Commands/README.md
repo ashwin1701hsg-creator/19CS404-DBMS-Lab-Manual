@@ -104,14 +104,7 @@ CREATE TABLE Table_Name (
 ```
 
 **Question 1**
---
--- Paste Question 1 here
-<img width="1370" height="316" alt="image" src="https://github.com/user-attachments/assets/f95eb771-02a3-4a4f-9e7d-da78a8d1a7b3" />
-
-
-```
-insert into Employee(EmployeeId,Name,Position,Department,Salary)values('1','Sarah Parker','Manager','HR','60000');
-```
+<img width="1260" height="407" alt="image" src="https://github.com/user-attachments/assets/be8ff7c1-fc0e-4474-b3f1-28448b2a37a6" />
 
 
 **Output:**
@@ -120,112 +113,80 @@ insert into Employee(EmployeeId,Name,Position,Department,Salary)values('1','Sara
 
 
 **Question 2**
----
--- Paste Question 2 here
-
-```sql
--- Paste your SQL code below for Question 2
-```
+<img width="1052" height="566" alt="image" src="https://github.com/user-attachments/assets/36ee9648-c6e4-4244-a0d5-64a1b758c0fe" />
 
 **Output:**
 
-![Output2](output.png)
+<img width="1165" height="395" alt="image" src="https://github.com/user-attachments/assets/43baf6cd-7baa-4cb9-bcc0-cbd0812aeff2" />
+
 
 **Question 3**
----
--- Paste Question 3 here
+<img width="1172" height="617" alt="image" src="https://github.com/user-attachments/assets/7a03c5cd-7f1c-4cb8-a787-74ed7e29c879" />
 
-```sql
--- Paste your SQL code below for Question 3
-```
 
 **Output:**
 
-![Output3](output.png)
+<img width="1245" height="485" alt="image" src="https://github.com/user-attachments/assets/e9081357-31b8-4561-9cce-0b34b59af394" />
+
 
 **Question 4**
----
--- Paste Question 4 here
+<img width="1382" height="707" alt="image" src="https://github.com/user-attachments/assets/fc2dee85-c473-4ee4-b8ec-89f64f2cea19" />
 
-```sql
--- Paste your SQL code below for Question 4
-```
 
 **Output:**
 
-![Output4](output.png)
+<img width="1277" height="345" alt="image" src="https://github.com/user-attachments/assets/70e23685-30a6-464c-b9b7-d2dbb5ff537f" />
+
 
 **Question 5**
----
--- Paste Question 5 here
+<img width="1415" height="636" alt="image" src="https://github.com/user-attachments/assets/ee77c091-ff0a-4087-8bf0-466f3bac1466" />
 
-```sql
--- Paste your SQL code below for Question 5
-```
 
 **Output:**
 
-![Output5](output.png)
+<img width="1287" height="352" alt="image" src="https://github.com/user-attachments/assets/5b11e578-b4c1-4f31-a7e9-1f0f829a1674" />
+
 
 **Question 6**
----
--- Paste Question 6 here
+<img width="887" height="525" alt="image" src="https://github.com/user-attachments/assets/d8ca46b7-220f-43f6-b91a-df916dc6fa6a" />
 
-```sql
--- Paste your SQL code below for Question 6
-```
 
 **Output:**
 
-![Output6](output.png)
+<img width="1282" height="330" alt="image" src="https://github.com/user-attachments/assets/505b2ef3-dabb-4641-9afc-1805c48d804c" />
+
 
 **Question 7**
----
--- Paste Question 7 here
+<img width="1112" height="665" alt="image" src="https://github.com/user-attachments/assets/2cf997a2-b684-4bb2-bc19-817d29362972" />
 
-```sql
--- Paste your SQL code below for Question 7
-```
 
 **Output:**
 
-![Output7](output.png)
+<img width="1282" height="411" alt="image" src="https://github.com/user-attachments/assets/c037ac9c-d4e6-4ae1-acdb-56439b2bf521" />
 
 **Question 8**
----
--- Paste Question 8 here
+<img width="1091" height="600" alt="image" src="https://github.com/user-attachments/assets/823062e8-b056-4e19-8866-1537ad3ed50b" />
 
-```sql
--- Paste your SQL code below for Question 8
-```
 
 **Output:**
 
-![Output8](output.png)
+<img width="1292" height="462" alt="image" src="https://github.com/user-attachments/assets/18c2b826-b315-4c89-9c7b-4bbe8dbea2a9" />
 
 **Question 9**
----
--- Paste Question 9 here
+<img width="1365" height="537" alt="image" src="https://github.com/user-attachments/assets/5bbd8610-2359-4bf3-8691-ac94509fd217" />
 
-```sql
--- Paste your SQL code below for Question 9
-```
 
 **Output:**
 
-![Output9](output.png)
+<img width="1280" height="305" alt="image" src="https://github.com/user-attachments/assets/b83c91ed-8834-4e5d-8b8c-7038d4940f25" />
 
 **Question 10**
----
--- Paste Question 10 here
+<img width="1037" height="555" alt="image" src="https://github.com/user-attachments/assets/745a848d-1352-457d-b87c-d204498a00dd" />
 
-```sql
--- Paste your SQL code below for Question 10
-```
 
 **Output:**
 
-![Output10](output.png)
+<img width="1262" height="337" alt="image" src="https://github.com/user-attachments/assets/05d66330-b7f9-403f-9c06-8acc55898aa4" />
 
 
 ## RESULT
