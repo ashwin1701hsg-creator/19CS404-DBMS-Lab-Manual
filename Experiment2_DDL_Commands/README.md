@@ -106,14 +106,18 @@ CREATE TABLE Table_Name (
 **Question 1**
 --
 -- Paste Question 1 here
+<img width="1370" height="316" alt="image" src="https://github.com/user-attachments/assets/f95eb771-02a3-4a4f-9e7d-da78a8d1a7b3" />
 
-```sql
--- Paste your SQL code below for Question 1
+
 ```
+insert into Employee(EmployeeId,Name,Position,Department,Salary)values('1','Sarah Parker','Manager','HR','60000');
+```
+
 
 **Output:**
 
-![Output1](output.png)
+<img width="1167" height="267" alt="image" src="https://github.com/user-attachments/assets/58c79eb8-3f18-48fd-9da4-c0e00015ec83" />
+
 
 **Question 2**
 ---
